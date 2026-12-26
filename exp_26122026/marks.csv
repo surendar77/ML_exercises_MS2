@@ -1,0 +1,10 @@
+sno,name,m1,m2,m3,status
+1,a,60,70,80,pass
+2,b,60,40,30,fail
+3,c,45,30,30,fail
+4,d,46,23,24,fail
+5,e,80,80,80,pass
+6,f,80,70,50,pass
+7,g,50,40,60,pass
+8,h,50,50,50,pass
+9,e,30,30,45,fail

@@ -1,0 +1,6 @@
+empno,empname, dept,salary,age,gender
+101,a, CSE,15000,25,
+102,b, AIML,16000,250,Female
+103,, ,15000,125,male
+104,d, ,15000,26,Female
+105,e, CSE,,28,male
