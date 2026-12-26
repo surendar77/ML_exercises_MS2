@@ -1,7 +1,7 @@
 import numpy as np
 x=np.array([1,2,3,4,5])
 y=np.array([20,30,40,50,60])
-#multiple hypothesis to create
+#multiple hypothesis to creates
 h1=x
 h2=2*x
 h3=10*x
